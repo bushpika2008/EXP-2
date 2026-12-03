@@ -115,13 +115,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="1056" height="1600" alt="WhatsApp Image 2026-12-03 at 21 12 37" src="https://github.com/user-attachments/assets/e8192fe4-e2b6-497c-8b84-cdf1d79c2fbf" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="722" height="1280" alt="WhatsApp Image 2026-12-03 at 21 13 02" src="https://github.com/user-attachments/assets/d4faa5c9-5628-4a48-a38f-57acf710f2bf" />
 
 **Figure 5:** Load characteristics
 
