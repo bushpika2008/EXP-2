@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:BUSHPIKA C** | | **Reg. No.: 212225230038** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date: 03.12.2026** | | **Batch / Section:** | |
 
 ---
 
